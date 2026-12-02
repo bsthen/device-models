@@ -851,9 +851,17 @@
     "brand": "AGM Mobile",
     "name": "AGM_PAD_T3"
   },
+  "AGM_P3_COMPACT": {
+    "brand": "AGM Mobile",
+    "name": "AGM_PAD_mini"
+  },
   "AGM_X6": {
     "brand": "AGM Mobile",
     "name": "AGM_X6"
+  },
+  "AGM_X7": {
+    "brand": "AGM Mobile",
+    "name": "AGM_X7"
   },
   "Android_Rugged": {
     "brand": "AGM Mobile",
@@ -35327,6 +35335,10 @@
     "brand": "FOSSiBOT",
     "name": "C17 SE"
   },
+  "C17 Lite": {
+    "brand": "FOSSiBOT",
+    "name": "C17_Lite_EEA"
+  },
   "C17 X": {
     "brand": "FOSSiBOT",
     "name": "C17_X_EEA_GO"
@@ -45078,6 +45090,10 @@
   "Wildfire E8 Plus": {
     "brand": "HTC",
     "name": "Wildfire E8 Plus"
+  },
+  "Wildfire E9": {
+    "brand": "HTC",
+    "name": "Wildfire E9"
   },
   "Wildfire E9 Plus": {
     "brand": "HTC",
@@ -57294,6 +57310,10 @@
   "TPSeries_1": {
     "brand": "IDspire",
     "name": "TPSeries_1"
+  },
+  "2605": {
+    "brand": "IIIF150",
+    "name": "2605"
   },
   "2707": {
     "brand": "IIIF150",
@@ -81607,6 +81627,10 @@
     "brand": "Maxwest",
     "name": "ASTRO 6T"
   },
+  "ASTRO A10": {
+    "brand": "Maxwest",
+    "name": "ASTRO A10"
+  },
   "ASTRO A55": {
     "brand": "Maxwest",
     "name": "ASTRO A55"
@@ -89222,6 +89246,10 @@
   "M12_4G": {
     "brand": "Multilaser",
     "name": "M12_4G"
+  },
+  "M12_WIFI": {
+    "brand": "Multilaser",
+    "name": "M12_WIFI"
   },
   "M7-3G": {
     "brand": "Multilaser",
@@ -99163,6 +99191,10 @@
     "brand": "Oukitel",
     "name": "C17_Plus_EEA"
   },
+  "OUKITEL_C17 S": {
+    "brand": "Oukitel",
+    "name": "C17_S_ROW"
+  },
   "C18_Plus": {
     "brand": "Oukitel",
     "name": "C18 Plus"
@@ -99546,6 +99578,14 @@
   "RT7 TITAN 5G": {
     "brand": "Oukitel",
     "name": "RT7_TITAN_5G_EEA"
+  },
+  "P2 Plus 5G": {
+    "brand": "Oukitel",
+    "name": "P2_Plus_5G_EEA"
+  },
+  "P2 Plus": {
+    "brand": "Oukitel",
+    "name": "P2_Plus_EEA"
   },
   "RT1": {
     "brand": "Oukitel",
@@ -101402,6 +101442,10 @@
   "Zen 6T": {
     "brand": "PROTON",
     "name": "Zen 6T"
+  },
+  "Zen 6T+": {
+    "brand": "PROTON",
+    "name": "Zen 6T+"
   },
   "PS101": {
     "brand": "PS",
@@ -114406,6 +114450,10 @@
   "SH4651": {
     "brand": "START",
     "name": "SH4651"
+  },
+  "SH6670": {
+    "brand": "START",
+    "name": "SH6670"
   },
   "Start S": {
     "brand": "START",
@@ -150671,6 +150719,10 @@
     "brand": "Ulefone",
     "name": "Armor_22"
   },
+  "Armor 22 Pro": {
+    "brand": "Ulefone",
+    "name": "Armor 22 Pro"
+  },
   "Armor 23 Ultra": {
     "brand": "Ulefone",
     "name": "Armor 23 Ultra"
@@ -150750,6 +150802,10 @@
   "Armor 34 Pro": {
     "brand": "Ulefone",
     "name": "Armor 34 Pro"
+  },
+  "Armor 35 Pro": {
+    "brand": "Ulefone",
+    "name": "Armor 35 Pro"
   },
   "Armor 36 Pro": {
     "brand": "Ulefone",
@@ -159774,6 +159830,10 @@
   "XANON X50": {
     "brand": "Walton",
     "name": "XANON X50"
+  },
+  "XANON X2 Ultra": {
+    "brand": "Walton",
+    "name": "XANON_X2_Ultra"
   },
   "XANON X90": {
     "brand": "Walton",
@@ -174454,6 +174514,10 @@
   "36018345": {
     "brand": "onn.",
     "name": "onn11Kids"
+  },
+  "36018343": {
+    "brand": "onn.",
+    "name": "onn13Pro"
   },
   "36018344": {
     "brand": "onn.",
