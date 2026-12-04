@@ -1027,6 +1027,10 @@
     "brand": "ALBADEEL",
     "name": "Smart TV"
   },
+  "ATR08AT": {
+    "brand": "ALLDOTECH",
+    "name": "ATR08AT"
+  },
   "ATR10AT": {
     "brand": "ALLDOTECH",
     "name": "ATR10AT"
@@ -1222,6 +1226,10 @@
   "D136_EEA": {
     "brand": "ANTEMPER",
     "name": "D136_EEA"
+  },
+  "M903-EEA": {
+    "brand": "ANTIOXID",
+    "name": "M903-EEA"
   },
   "AnPad_U2": {
     "brand": "ANXONIT",
@@ -4550,6 +4558,10 @@
   "PIC7GS13": {
     "brand": "Advantage Air",
     "name": "PIC7GS13"
+  },
+  "PIC7GS16": {
+    "brand": "Advantage Air",
+    "name": "PIC7GS16"
   },
   "PIC7GS8": {
     "brand": "Advantage Air",
@@ -12167,6 +12179,10 @@
     "brand": "BLOW",
     "name": "PlatinumTAB11_4G"
   },
+  "PlatinumTAB11_4G_V2": {
+    "brand": "BLOW",
+    "name": "PlatinumTAB11_4G_V2"
+  },
   "PlatinumTAB8_4G": {
     "brand": "BLOW",
     "name": "PlatinumTAB8_4G"
@@ -12330,6 +12346,10 @@
   "I9_Plus_ROW": {
     "brand": "BMAX",
     "name": "I9_Plus_ROW"
+  },
+  "I9_Plus_WiFi": {
+    "brand": "BMAX",
+    "name": "I9_Plus_WiFi"
   },
   "I9_Plus_WireFree": {
     "brand": "BMAX",
@@ -18907,6 +18927,10 @@
     "brand": "CEPTER",
     "name": "CTABEVOP12"
   },
+  "CTABEVOS14": {
+    "brand": "CEPTER",
+    "name": "CTABEVOS14"
+  },
   "CTABLOTUS11KB": {
     "brand": "CEPTER",
     "name": "CTABLOTUS11KB"
@@ -19130,6 +19154,10 @@
   "CX10": {
     "brand": "CILICO",
     "name": "CX10"
+  },
+  "CX60": {
+    "brand": "CILICO",
+    "name": "CX60"
   },
   "F750": {
     "brand": "CILICO",
@@ -28882,6 +28910,10 @@
   "Pad12_pro": {
     "brand": "DigitEdge",
     "name": "Pad12_pro"
+  },
+  "Pad12_ultra": {
+    "brand": "DigitEdge",
+    "name": "Pad12_ultra"
   },
   "Pad12pro": {
     "brand": "VIKUSHA",
@@ -39154,6 +39186,10 @@
   "GLF27": {
     "brand": "GeneralLuxe",
     "name": "GLF27"
+  },
+  "GLF47": {
+    "brand": "GeneralLuxe",
+    "name": "GLF47"
   },
   "E-Tab10": {
     "brand": "GeneralMobile",
@@ -65694,6 +65730,10 @@
   "Titanium_S9Plus": {
     "brand": "Karbonn",
     "name": "Titanium_S9Plus"
+  },
+  "ZenZ Pro": {
+    "brand": "Karbonn",
+    "name": "ZenZ Pro"
   },
   "KG555 Pro": {
     "brand": "Karma",
@@ -112724,7 +112764,7 @@
     "name": "Xever 7"
   },
   "Xever 7 Pro": {
-    "brand": "RuggON",
+    "brand": "RugOne",
     "name": "Xever 7 Pro"
   },
   "Xever 8": {
@@ -113330,6 +113370,10 @@
   "MATE 10": {
     "brand": "SEGO",
     "name": "MATE_10"
+  },
+  "NOTE80_Pro+": {
+    "brand": "SEGO",
+    "name": "NOTE80 Pro+"
   },
   "Note 80 Ultra": {
     "brand": "SEGO",
@@ -137683,6 +137727,10 @@
     "brand": "Symphony",
     "name": "INOVA"
   },
+  "MAX 16": {
+    "brand": "Symphony",
+    "name": "MAX 16"
+  },
   "MAX 20": {
     "brand": "Symphony",
     "name": "MAX 20"
@@ -145627,6 +145675,10 @@
     "brand": "Teachmint_X",
     "name": "Teachmint_XC"
   },
+  "Teachmint_XT": {
+    "brand": "Teachmint_X",
+    "name": "Teachmint_XT"
+  },
   "Teachmint_X_L": {
     "brand": "Teachmint_X",
     "name": "Teachmint_X_L"
@@ -146334,6 +146386,10 @@
   "P50T_E_ROW": {
     "brand": "Teclast",
     "name": "P50T_E_ROW"
+  },
+  "P50T_YC": {
+    "brand": "Teclast",
+    "name": "P50T_YC_EEA"
   },
   "P50_BB_US": {
     "brand": "Teclast",
@@ -161639,6 +161695,10 @@
     "brand": "Wpawa",
     "name": "HT10_Ultra_A17"
   },
+  "HT20": {
+    "brand": "Wpawa",
+    "name": "HT20"
+  },
   "ACE": {
     "brand": "X-Age",
     "name": "ACE"
@@ -175998,10 +176058,6 @@
   "Valuer_V8": {
     "brand": "redfox",
     "name": "Valuer_V8"
-  },
-  "Wizpad Valuer R10S": {
-    "brand": "redfox",
-    "name": "Wizpad_Valuer_R10S"
   },
   "R10X": {
     "brand": "redfox",
