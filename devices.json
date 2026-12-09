@@ -12359,6 +12359,10 @@
     "brand": "BMAX",
     "name": "I11_S_Pro"
   },
+  "I11_Turbo": {
+    "brand": "BMAX",
+    "name": "I11_Wifi"
+  },
   "I12_A_Power": {
     "brand": "BMAX",
     "name": "I12_A_Power"
@@ -63099,6 +63103,14 @@
     "brand": "OnePlus",
     "name": "H93A"
   },
+  "KD21AN": {
+    "brand": "JMGO",
+    "name": "JMGO Iris Ultra"
+  },
+  "KD11AX": {
+    "brand": "JMGO",
+    "name": "JMGO Iris Ultra Max"
+  },
   "K931AO": {
     "brand": "JMGO",
     "name": "JMGO N3 Ultimate"
@@ -63162,6 +63174,10 @@
   "J2607": {
     "brand": "JOVI",
     "name": "JOVI V80"
+  },
+  "J2612": {
+    "brand": "JOVI",
+    "name": "JOVI V80 FE"
   },
   "J2505": {
     "brand": "JOVI",
@@ -108023,6 +108039,10 @@
     "brand": "ProDVX",
     "name": "APPC-10SLBe"
   },
+  "APPC-10Se": {
+    "brand": "ProDVX",
+    "name": "APPC_10Se"
+  },
   "SMIG_VI": {
     "brand": "ProGLP",
     "name": "SMIG_VI"
@@ -110094,6 +110114,10 @@
   "NX799J": {
     "brand": "REDMAGIC",
     "name": "红魔11 Air"
+  },
+  "NX819J": {
+    "brand": "REDMAGIC",
+    "name": "NX819J_A"
   },
   "NX809J": {
     "brand": "ZTE",
@@ -114338,6 +114362,10 @@
   "SMART Board GX (V4) Plus Series NA": {
     "brand": "SMART Technologies",
     "name": "gxv4na"
+  },
+  "SVID268": {
+    "brand": "SMARTVISION",
+    "name": "SVID268"
   },
   "SK3402": {
     "brand": "SMART_KASSEL",
@@ -133682,6 +133710,10 @@
   "Smarti T2 plus": {
     "brand": "Smarti",
     "name": "Smarti T2 plus"
+  },
+  "Smarti_A16": {
+    "brand": "Smarti",
+    "name": "Smarti_A16"
   },
   "Smarti_Gen_1": {
     "brand": "Smarti",
@@ -169411,6 +169443,10 @@
     "brand": "ZTE",
     "name": "Z2582"
   },
+  "Z2601": {
+    "brand": "ZTE",
+    "name": "Z2601"
+  },
   "Z3153V": {
     "brand": "ZTE",
     "name": "Z3153V"
@@ -174414,6 +174450,10 @@
   "V2606A": {
     "brand": "iQOO",
     "name": "iQOO 16"
+  },
+  "I2606": {
+    "brand": "iQOO",
+    "name": "iQOO 16s"
   },
   "I2405": {
     "brand": "iQOO",
