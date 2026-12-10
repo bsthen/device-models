@@ -16827,6 +16827,10 @@
     "brand": "Blu",
     "name": "BOLD N4"
   },
+  "C11": {
+    "brand": "UGRIHACH",
+    "name": "C11_EEA"
+  },
   "C4": {
     "brand": "MeanIT",
     "name": "C4"
@@ -17102,6 +17106,10 @@
   "G40": {
     "brand": "Haier",
     "name": "G40"
+  },
+  "G42": {
+    "brand": "Blu",
+    "name": "G42"
   },
   "G43": {
     "brand": "Blu",
@@ -28989,7 +28997,7 @@
   },
   "Digit Sonic Pro": {
     "brand": "Digit",
-    "name": "Sonic_Pro"
+    "name": "Sonic_Pro_PK"
   },
   "Tab2": {
     "brand": "Stylos",
@@ -34301,7 +34309,7 @@
   },
   "M70": {
     "brand": "raemond",
-    "name": "M70_US_A"
+    "name": "M70_US_B"
   },
   "M80": {
     "brand": "Evercoss",
@@ -37244,7 +37252,7 @@
     "name": "Foxtel Now box"
   },
   "F17": {
-    "brand": "Franko",
+    "brand": "General_luxe",
     "name": "F17"
   },
   "H6733": {
@@ -58690,6 +58698,10 @@
   "i785Q": {
     "brand": "IView",
     "name": "SupraPad i785Q"
+  },
+  "YC860IWB26C0001": {
+    "brand": "IWB(YC)",
+    "name": "Interactive Whiteboard"
   },
   "IWRIST_M11": {
     "brand": "IWRIST",
@@ -99695,10 +99707,6 @@
     "brand": "Oukitel",
     "name": "C10 Pro"
   },
-  "C11": {
-    "brand": "UGRIHACH",
-    "name": "C11_EEA"
-  },
   "C11_Pro": {
     "brand": "Oukitel",
     "name": "C11 Pro"
@@ -101518,6 +101526,14 @@
   "26020PC1AI": {
     "brand": "POCO",
     "name": "POCO C85x 5G"
+  },
+  "2606FPC72L": {
+    "brand": "POCO",
+    "name": "POCO C95 Pro"
+  },
+  "2606FPC72Y": {
+    "brand": "POCO",
+    "name": "POCO C95 Pro"
   },
   "POCO F2 Pro": {
     "brand": "POCO",
@@ -111002,6 +111018,14 @@
   "2508CRN2BI": {
     "brand": "Redmi",
     "name": "REDMI 15C 5G"
+  },
+  "2606FRN72L": {
+    "brand": "Redmi",
+    "name": "REDMI 17"
+  },
+  "2606FRN72Y": {
+    "brand": "Redmi",
+    "name": "REDMI 17"
   },
   "26062RN92G": {
     "brand": "Redmi",
@@ -136471,6 +136495,10 @@
     "brand": "Specktron",
     "name": "UDX_ProLite_series"
   },
+  "UDX_S2_Pro2_series": {
+    "brand": "Specktron",
+    "name": "UDX_S2_Pro2"
+  },
   "UDX_series": {
     "brand": "Specktron",
     "name": "UDX_Series"
@@ -146355,6 +146383,10 @@
     "brand": "Techview",
     "name": "S18Pro"
   },
+  "Tech_Pad_A13": {
+    "brand": "Techview",
+    "name": "Tech_Pad_A13"
+  },
   "Tab_80_LTE": {
     "brand": "Techview",
     "name": "Techview_Tab_80_LTE"
@@ -146797,7 +146829,7 @@
   },
   "P50T_YC": {
     "brand": "Teclast",
-    "name": "P50T_YC_EEA"
+    "name": "P50T_YC_US"
   },
   "P50_BB_US": {
     "brand": "Teclast",
@@ -147202,6 +147234,10 @@
   "T65_ROW": {
     "brand": "Teclast",
     "name": "T65_ROW"
+  },
+  "T65_Y": {
+    "brand": "Teclast",
+    "name": "T65_Y_US"
   },
   "T70Max": {
     "brand": "Teclast",
@@ -149514,6 +149550,10 @@
   "P9_arm64": {
     "brand": "Telpo",
     "name": "P9"
+  },
+  "TPS360C": {
+    "brand": "Telpo",
+    "name": "TPS360C"
   },
   "UX": {
     "brand": "Telpo",
@@ -158472,8 +158512,8 @@
     "name": "vivo Pad Air"
   },
   "PA2511": {
-    "brand": "Vivo",
-    "name": "vivo Pad SE"
+    "brand": "vivo",
+    "name": "Pad SE 2s"
   },
   "PA2373": {
     "brand": "Vivo",
@@ -174479,6 +174519,10 @@
     "brand": "iQOO",
     "name": "iQOO Neo12"
   },
+  "iPA2693": {
+    "brand": "iQOO",
+    "name": "iQOO Pad Pro 8.8\""
+  },
   "iPA2691": {
     "brand": "iQOO",
     "name": "iQOO Pad Ultra"
@@ -174490,6 +174534,10 @@
   "iPA2575": {
     "brand": "iQOO",
     "name": "iQOO Pad5 Pro"
+  },
+  "iPA2673": {
+    "brand": "iQOO",
+    "name": "iQOO Pad6 Pro"
   },
   "I2502": {
     "brand": "iQOO",
@@ -174519,6 +174567,10 @@
     "brand": "iQOO",
     "name": "iQOO Z11 5G"
   },
+  "I2514": {
+    "brand": "iQOO",
+    "name": "iQOO Z11 5G"
+  },
   "I2515": {
     "brand": "iQOO",
     "name": "iQOO Z11 Lite 44W 5G"
@@ -174542,6 +174594,14 @@
   "I2507": {
     "brand": "iQOO",
     "name": "iQOO Z11x 5G"
+  },
+  "I2605": {
+    "brand": "iQOO",
+    "name": "iQOO Z11xa 5G"
+  },
+  "I2604": {
+    "brand": "iQOO",
+    "name": "iQOO Z12 5G"
   },
   "I2516": {
     "brand": "iQOO",
@@ -177059,6 +177119,10 @@
     "brand": "vivo",
     "name": "T5x 5G"
   },
+  "V2652": {
+    "brand": "vivo",
+    "name": "T6 5G"
+  },
   "V2667": {
     "brand": "vivo",
     "name": "T6 Lite 5G"
@@ -177183,6 +177247,10 @@
     "brand": "vivo",
     "name": "Y600 5G"
   },
+  "V2673": {
+    "brand": "vivo",
+    "name": "V80 Lite 5G"
+  },
   "V2436A": {
     "brand": "vivo",
     "name": "X Fold5"
@@ -177264,6 +177332,10 @@
     "name": "X300s"
   },
   "V2609A": {
+    "brand": "vivo",
+    "name": "X500"
+  },
+  "V2619": {
     "brand": "vivo",
     "name": "X500"
   },
