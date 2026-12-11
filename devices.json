@@ -15379,6 +15379,10 @@
     "brand": "Blackshark",
     "name": "Pad_7_Pro_UE"
   },
+  "BSA3": {
+    "brand": "Blackshark",
+    "name": "Pad_Lite"
+  },
   "SHARK KSR-A0": {
     "brand": "Blackshark",
     "name": "SHARK KSR-A0"
@@ -86971,6 +86975,10 @@
     "brand": "TOPELOTEK",
     "name": "V7"
   },
+  "Smart Kicka 6": {
+    "brand": "Morep",
+    "name": "Smart Kicka 6"
+  },
   "M521": {
     "brand": "Morep",
     "name": "Smart V1"
@@ -91426,6 +91434,10 @@
   "SP1068A": {
     "brand": "NEOTAB",
     "name": "SP1068A"
+  },
+  "NEO N6": {
+    "brand": "NEO_VIBES",
+    "name": "NEO_N6"
   },
   "N810 i7": {
     "brand": "NESO",
@@ -97555,6 +97567,10 @@
     "brand": "Oppo",
     "name": "Find X10"
   },
+  "OPG09": {
+    "brand": "Oppo",
+    "name": "Find X10"
+  },
   "PNA110": {
     "brand": "Oppo",
     "name": "Find X10 E"
@@ -100834,6 +100850,10 @@
   "L1620": {
     "brand": "PAX (CN)",
     "name": "L1620"
+  },
+  "SK900": {
+    "brand": "PAX (CN)",
+    "name": "SK900"
   },
   "PBDV704DVDB": {
     "brand": "PBS Kids",
@@ -176731,17 +176751,25 @@
     "brand": "solanamobile",
     "name": "Seeker"
   },
+  "SPECTRA J7": {
+    "brand": "spectramobile",
+    "name": "SPECTRA  J7"
+  },
+  "SPECTRA J8": {
+    "brand": "spectramobile",
+    "name": "SPECTRA  J8"
+  },
   "SPECTRA GO": {
     "brand": "spectramobile",
-    "name": "SPECTRA GO"
+    "name": "SPECTRA_GO1"
   },
   "SPECTRA PLAY": {
     "brand": "spectramobile",
-    "name": "SPECTRA PLAY"
+    "name": "SPECTRA_PLAY1"
   },
   "SPECTRA A2": {
     "brand": "spectramobile",
-    "name": "SPECTRA_A2"
+    "name": "SPECTRA_A21"
   },
   "Spectra J1": {
     "brand": "spectramobile",
