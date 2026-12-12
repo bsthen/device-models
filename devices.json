@@ -89515,6 +89515,14 @@
     "brand": "Movitel",
     "name": "M9118"
   },
+  "M9921": {
+    "brand": "Movitel",
+    "name": "M9921"
+  },
+  "M9922": {
+    "brand": "Movitel",
+    "name": "M9922"
+  },
   "Movitel_M9104": {
     "brand": "Movitel",
     "name": "Movitel_M9104"
@@ -95915,6 +95923,10 @@
     "brand": "OnePlus",
     "name": "OnePlus Turbo 6"
   },
+  "PYP110": {
+    "brand": "OnePlus",
+    "name": "OnePlus Turbo 7 Pro"
+  },
   "OPWWE231": {
     "brand": "OnePlus",
     "name": "OnePlus Watch 2"
@@ -96034,6 +96046,10 @@
   "OneScreen Wandr": {
     "brand": "OneScreen",
     "name": "Wandr_W1"
+  },
+  "Onfon Nova7 plus": {
+    "brand": "Onfon",
+    "name": "Onfon_Nova7_ plus"
   },
   "AT101-1118": {
     "brand": "Onix",
@@ -113434,6 +113450,10 @@
   "Smart One": {
     "brand": "Ruio",
     "name": "Smart One"
+  },
+  "Y5518": {
+    "brand": "Ruio",
+    "name": "Y5518"
   },
   "RT-1708": {
     "brand": "Rumie",
@@ -158990,6 +159010,10 @@
   "Sechocha Ultra 2": {
     "brand": "Vodacom",
     "name": "Sechocha_Ultra_2"
+  },
+  "Smart Kicka 7 Plus": {
+    "brand": "Vodacom",
+    "name": "Smart_Kicka7_Plus"
   },
   "Vodafone 785": {
     "brand": "Vodafone",
