@@ -10833,7 +10833,7 @@
   },
   "CP20_PRO": {
     "brand": "PEICHENG",
-    "name": "CP20UR"
+    "name": "CP20_PRO"
   },
   "CP30": {
     "brand": "Atozee",
@@ -33026,6 +33026,10 @@
   "X6Pro": {
     "brand": "Xmobile",
     "name": "X6_Pro"
+  },
+  "X6TPro": {
+    "brand": "Easymer",
+    "name": "X6TPro_US"
   },
   "ECHO_HOLI": {
     "brand": "Echo Mobiles",
@@ -58395,6 +58399,10 @@
     "brand": "IRA (explore more)",
     "name": "IRA_T808M_Wishtel"
   },
+  "IRA_T811M": {
+    "brand": "IRA (explore more)",
+    "name": "IRA_T811M"
+  },
   "IRA_W801": {
     "brand": "IRA (explore more)",
     "name": "IRA_W801"
@@ -73094,6 +73102,10 @@
   "Logic L67 PRO MAX": {
     "brand": "LOGIC",
     "name": "Logic L67 PRO MAX"
+  },
+  "Logic_L68C": {
+    "brand": "LOGIC",
+    "name": "Logic L68C"
   },
   "Logic L68M Plus": {
     "brand": "LOGIC",
@@ -95923,6 +95935,10 @@
     "brand": "OnePlus",
     "name": "OnePlus Turbo 6"
   },
+  "PYN110": {
+    "brand": "OnePlus",
+    "name": "OnePlus Turbo 7"
+  },
   "PYP110": {
     "brand": "OnePlus",
     "name": "OnePlus Turbo 7 Pro"
@@ -115885,7 +115901,7 @@
   },
   "P10_R": {
     "brand": "SVITOO",
-    "name": "P10R_EEA"
+    "name": "P10R_ROW"
   },
   "P10_A": {
     "brand": "SVITOO",
@@ -146455,6 +146471,22 @@
     "brand": "Teclast",
     "name": "ArtPad_ROW"
   },
+  "ArtPad_Y_EEA": {
+    "brand": "Teclast",
+    "name": "ArtPad_Y_EEA"
+  },
+  "ArtPad_Y_ROW": {
+    "brand": "Teclast",
+    "name": "ArtPad_Y_ROW"
+  },
+  "ArtPad_Y_RUS": {
+    "brand": "Teclast",
+    "name": "ArtPad_Y_RUS"
+  },
+  "ArtPad_Y_US": {
+    "brand": "Teclast",
+    "name": "ArtPad_Y_US"
+  },
   "M20_4G": {
     "brand": "Teclast",
     "name": "M20_4G"
@@ -154426,6 +154458,10 @@
   "Veidoo S30": {
     "brand": "Veidoo",
     "name": "Veidoo_S30"
+  },
+  "Veidoo_S40_Pro": {
+    "brand": "Veidoo",
+    "name": "Veidoo_S40_Pro"
   },
   "SXX01G": {
     "brand": "Veld",
@@ -164587,6 +164623,10 @@
     "brand": "YISHENGTC",
     "name": "EMEETING_3588"
   },
+  "EMEETING_EDU_V3": {
+    "brand": "YISHENGTC",
+    "name": "EMEETING_EDU_V3"
+  },
   "OPS_3576": {
     "brand": "YISHENGTC",
     "name": "OPS_3576"
@@ -171243,6 +171283,14 @@
     "brand": "Zebra",
     "name": "ET401"
   },
+  "ET401PL": {
+    "brand": "Zebra",
+    "name": "ET401"
+  },
+  "ET401PW": {
+    "brand": "Zebra",
+    "name": "ET401"
+  },
   "ET45": {
     "brand": "Zebra",
     "name": "ET45"
@@ -172742,6 +172790,10 @@
   "SDA-700TAB": {
     "brand": "carrozzeria",
     "name": "SDA-700TAB"
+  },
+  "Pamir": {
+    "brand": "celexon",
+    "name": "CELEXON_INTERACTIVE_DISPLAY"
   },
   "RZ2408": {
     "brand": "chocoZAP",
@@ -175557,7 +175609,7 @@
   },
   "Prowise": {
     "brand": "prowise",
-    "name": "ProwiseTouchscreenTen"
+    "name": "ProwiseUltra"
   },
   "TSxG4": {
     "brand": "prowise",
@@ -177134,6 +177186,10 @@
   "V2620A": {
     "brand": "vivo",
     "name": "S60t"
+  },
+  "V2626A": {
+    "brand": "vivo",
+    "name": "S70 旗舰版"
   },
   "V2510": {
     "brand": "vivo",
