@@ -51135,6 +51135,10 @@
     "brand": "HorusVision",
     "name": "FieldHub1_0_ROW"
   },
+  "A67V": {
+    "brand": "Hosan",
+    "name": "A67V"
+  },
   "L62": {
     "brand": "Hosan",
     "name": "L62"
@@ -113467,6 +113471,10 @@
     "brand": "Ruio",
     "name": "Smart One"
   },
+  "Zip Plus": {
+    "brand": "Ruio",
+    "name": "Smart One"
+  },
   "Y5518": {
     "brand": "Ruio",
     "name": "Y5518"
@@ -146231,6 +146239,10 @@
     "brand": "Technocrat",
     "name": "SC777-F"
   },
+  "Elite 130E": {
+    "brand": "Technopc",
+    "name": "Elite_130E"
+  },
   "QUANTUM ZIRCON 11Q801": {
     "brand": "Technopc",
     "name": "QUANTUM_ZIRCON_11Q801_TR"
@@ -150751,6 +150763,14 @@
     "brand": "Trend Mobile",
     "name": "TREND_T4"
   },
+  "Trend Lite 08": {
+    "brand": "Trend Mobile",
+    "name": "Trend_Lite_08"
+  },
+  "Trend Lite 08 s": {
+    "brand": "Trend Mobile",
+    "name": "Trend_Lite_08_s"
+  },
   "TS-X": {
     "brand": "Trend Solar",
     "name": "TS-X"
@@ -154462,6 +154482,10 @@
   "Veidoo_S40_Pro": {
     "brand": "Veidoo",
     "name": "Veidoo_S40_Pro"
+  },
+  "Veidoo_S50_Pro": {
+    "brand": "Veidoo",
+    "name": "Veidoo_S50_Pro"
   },
   "SXX01G": {
     "brand": "Veld",
@@ -159018,6 +159042,10 @@
   "VOCAL V11": {
     "brand": "Vocal",
     "name": "V11"
+  },
+  "VOCAL V0CoreN": {
+    "brand": "Vocal",
+    "name": "Vocal V0 Core"
   },
   "Vocal V1 Core": {
     "brand": "Vocal",
@@ -177186,6 +177214,10 @@
   "V2620A": {
     "brand": "vivo",
     "name": "S60t"
+  },
+  "V2637A": {
+    "brand": "vivo",
+    "name": "S70"
   },
   "V2626A": {
     "brand": "vivo",
