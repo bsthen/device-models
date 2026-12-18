@@ -1728,8 +1728,8 @@
     "name": "AT&T Maestro™ Plus"
   },
   "SN512A": {
-    "brand": "AT&T",
-    "name": "AT&T Motivate® Pro 2 5G"
+    "brand": "Attila",
+    "name": "SN512A_RC"
   },
   "SN509A": {
     "brand": "AT&T",
@@ -29001,7 +29001,7 @@
   },
   "Digit Sonic Pro": {
     "brand": "Digit",
-    "name": "Sonic_Pro_PK"
+    "name": "Sonic_Pro_TR"
   },
   "Tab2": {
     "brand": "Stylos",
@@ -45569,7 +45569,7 @@
   },
   "TabT10": {
     "brand": "HUIHUANG",
-    "name": "TabT10_EEA"
+    "name": "TabT10_US"
   },
   "X10S": {
     "brand": "XMART",
@@ -115927,6 +115927,10 @@
     "brand": "SVITOO",
     "name": "P10_D_US"
   },
+  "P10_F": {
+    "brand": "SVITOO",
+    "name": "P10_F_EEA"
+  },
   "P10_T": {
     "brand": "SVITOO",
     "name": "P10_T_US"
@@ -145903,6 +145907,10 @@
     "brand": "TVPLUS",
     "name": "TVPLUS BOX"
   },
+  "ZT5232": {
+    "brand": "TVPLUS",
+    "name": "ZT5232"
+  },
   "TVSE-HS65-5G": {
     "brand": "TVS-E",
     "name": "HS65-5G"
@@ -150763,6 +150771,10 @@
     "brand": "Trend Mobile",
     "name": "TREND_T4"
   },
+  "Trend Prime 200": {
+    "brand": "Trend Mobile",
+    "name": "Trend Prime 200"
+  },
   "Trend Lite 08": {
     "brand": "Trend Mobile",
     "name": "Trend_Lite_08"
@@ -154486,6 +154498,10 @@
   "Veidoo_S50_Pro": {
     "brand": "Veidoo",
     "name": "Veidoo_S50_Pro"
+  },
+  "Veidoo_S60_Pro": {
+    "brand": "Veidoo",
+    "name": "Veidoo_S60_Pro"
   },
   "SXX01G": {
     "brand": "Veld",
@@ -164542,6 +164558,10 @@
   "X10MT87": {
     "brand": "Xtratech",
     "name": "X10MT87"
+  },
+  "X11MK16": {
+    "brand": "Xtratech",
+    "name": "X11MK16"
   },
   "X739Q": {
     "brand": "Xtratech",
