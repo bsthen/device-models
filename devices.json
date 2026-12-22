@@ -22971,6 +22971,10 @@
     "brand": "Compaq",
     "name": "QTAB_PLUS_LTE"
   },
+  "QTAB_PLUS_LTEb": {
+    "brand": "Compaq",
+    "name": "QTAB_PLUS_LTEb"
+  },
   "QTab10_LTE": {
     "brand": "Compaq",
     "name": "QTab10.1_LTE"
@@ -33038,6 +33042,10 @@
   "X6TPro": {
     "brand": "Easymer",
     "name": "X6TPro_US"
+  },
+  "X6T": {
+    "brand": "Easymer",
+    "name": "X6T_G"
   },
   "ECHO_HOLI": {
     "brand": "Echo Mobiles",
@@ -99051,6 +99059,10 @@
     "brand": "Oppo",
     "name": "Reno17"
   },
+  "CPH3013": {
+    "brand": "Oppo",
+    "name": "Reno17c 5G"
+  },
   "PND110": {
     "brand": "Oppo",
     "name": "Reno17 Pro"
@@ -115953,7 +115965,7 @@
   },
   "P10_F": {
     "brand": "SVITOO",
-    "name": "P10_F_EEA"
+    "name": "P10_F_ROW"
   },
   "P10_T": {
     "brand": "SVITOO",
@@ -153514,6 +153526,10 @@
   "UIT": {
     "brand": "VECT",
     "name": "VECT-IFPD"
+  },
+  "M908-EEA": {
+    "brand": "VELVDIVA",
+    "name": "M908-EEA"
   },
   "VENSTAR2050": {
     "brand": "VENSTAR",
