@@ -31391,6 +31391,10 @@
     "brand": "DreamPos",
     "name": "LeoPos7_EEA"
   },
+  "IF5075W76C": {
+    "brand": "DreamSource",
+    "name": "InteractiveFlatPanel"
+  },
   "DMX-ST7A": {
     "brand": "Dreamax",
     "name": "DMX-ST7A"
@@ -81527,6 +81531,10 @@
     "brand": "Majestic",
     "name": "TAB_922_MAX"
   },
+  "TAB_923_MAX": {
+    "brand": "Majestic",
+    "name": "TAB_923_MAX"
+  },
   "iQM801": {
     "brand": "Making Life Simple",
     "name": "Brace"
@@ -97967,6 +97975,10 @@
     "brand": "Oppo",
     "name": "OPD2102A"
   },
+  "OPD2603": {
+    "brand": "Oppo",
+    "name": "OPD2603"
+  },
   "OPG02": {
     "brand": "Oppo",
     "name": "OPG02_jp_kdi"
@@ -111366,6 +111378,14 @@
   "2609FRA74I": {
     "brand": "Redmi",
     "name": "REDMI Note 17 Pro Max 5G"
+  },
+  "M077CE": {
+    "brand": "Redmi",
+    "name": "REDMI Note 18"
+  },
+  "M540BF": {
+    "brand": "Redmi",
+    "name": "REDMI Note 18 Pro"
   },
   "25040RP0AC": {
     "brand": "Redmi",
@@ -151631,6 +151651,10 @@
     "brand": "UWIN",
     "name": "Draco"
   },
+  "A5-O": {
+    "brand": "UXD(sz)",
+    "name": "A5-O"
+  },
   "USS": {
     "brand": "Ubiquiti",
     "name": "USS"
@@ -163050,6 +163074,10 @@
   "X8MT16": {
     "brand": "Xtratech",
     "name": "X8MT16"
+  },
+  "B866V2M-XTRIM": {
+    "brand": "XTRIM PLAY",
+    "name": "B866V2M-XTRIM"
   },
   "Quantum_Q10x+": {
     "brand": "XView",
@@ -177274,6 +177302,10 @@
   "PA2535": {
     "brand": "vivo",
     "name": "PA2535"
+  },
+  "VP2601": {
+    "brand": "vivo",
+    "name": "Pad FE"
   },
   "PA2553": {
     "brand": "vivo",
