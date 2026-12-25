@@ -35643,6 +35643,10 @@
     "brand": "FOSSiBOT",
     "name": "C17_Lite_EEA"
   },
+  "C17": {
+    "brand": "Oukitel",
+    "name": "C17_go_ROW"
+  },
   "C17 X": {
     "brand": "FOSSiBOT",
     "name": "C17_X_EEA_GO"
@@ -64667,6 +64671,10 @@
     "brand": "KENSHI",
     "name": "101HZ1C"
   },
+  "1095EL1A": {
+    "brand": "KENSHI",
+    "name": "1095EL1A"
+  },
   "8HH1A": {
     "brand": "KENSHI",
     "name": "8HH1A"
@@ -72995,6 +73003,10 @@
     "brand": "LINNEX",
     "name": "LI22"
   },
+  "LX18 Pro Max": {
+    "brand": "LINNEX",
+    "name": "LX18_Pro_Max_BD"
+  },
   "LINSAY F-7HD2CORE/F-7HD4CORE/F-10HD2CORE/F-10XHD4CORE": {
     "brand": "LINSAY",
     "name": "F-7HD2CORE / F-7HD4CORE / F-10HD2CORE /F-10XHD4CORE"
@@ -74360,8 +74372,8 @@
     "name": "A77"
   },
   "A82": {
-    "brand": "Lava",
-    "name": "A82"
+    "brand": "Unihertz",
+    "name": "AG-A82"
   },
   "Lava A89": {
     "brand": "Lava",
@@ -79563,6 +79575,10 @@
     "brand": "Look2innovate",
     "name": "LKTABLET3"
   },
+  "LoopPhone": {
+    "brand": "loopDL",
+    "name": "LoopPhone"
+  },
   "Tambour": {
     "brand": "Louis Vuitton",
     "name": "Tambour Horizon"
@@ -80478,6 +80494,10 @@
   "TABM_P1095": {
     "brand": "MIRAY",
     "name": "TABM_P1095"
+  },
+  "TABM_P86": {
+    "brand": "MIRAY",
+    "name": "TABM_P86"
   },
   "TM4G_1006": {
     "brand": "MIRAY",
@@ -91899,6 +91919,14 @@
     "brand": "NW(NORWIN)",
     "name": "NW1"
   },
+  "GS6806": {
+    "brand": "NX(Dubai)",
+    "name": "NXE5001"
+  },
+  "NXE5001": {
+    "brand": "NX(Dubai)",
+    "name": "NXE5001"
+  },
   "NYX_A1": {
     "brand": "NYX Mobile",
     "name": "A1"
@@ -94477,7 +94505,7 @@
   },
   "OK17ProMax4G": {
     "brand": "OKING",
-    "name": "OK17ProMax4G"
+    "name": "OKS26Ultra-4G"
   },
   "GEN-10": {
     "brand": "OKSI",
@@ -99867,10 +99895,6 @@
     "brand": "Oukitel",
     "name": "C16 Pro"
   },
-  "C17": {
-    "brand": "Oukitel",
-    "name": "C17_go_ROW"
-  },
   "C17 Mini": {
     "brand": "Oukitel",
     "name": "C17_Mini_go_EEA"
@@ -103671,6 +103695,10 @@
     "brand": "Pastigio",
     "name": "SMY_17_M07R6_EEA"
   },
+  "PatePhone 01": {
+    "brand": "PateplayLab",
+    "name": "PatePhone_01_EEA"
+  },
   "Pavapro7bk": {
     "brand": "Pavapro",
     "name": "PavaPro7bk"
@@ -104350,6 +104378,10 @@
   "T7250": {
     "brand": "Philips",
     "name": "T7250"
+  },
+  "T7280": {
+    "brand": "Philips",
+    "name": "T7280"
   },
   "T7305L": {
     "brand": "Philips",
@@ -107826,6 +107858,10 @@
   "L1008": {
     "brand": "Pretech",
     "name": "L1008"
+  },
+  "L1009": {
+    "brand": "Pretech",
+    "name": "L1009"
   },
   "P301_L1108": {
     "brand": "Pretech",
@@ -113950,6 +113986,10 @@
   "NOTE_80": {
     "brand": "SEGO",
     "name": "SEGO_NOTE_80"
+  },
+  "SEGO Pixel": {
+    "brand": "SEGO",
+    "name": "SEGO_Pixel"
   },
   "Smart 20 HD": {
     "brand": "SEGO",
@@ -146537,7 +146577,7 @@
   },
   "S16PRO": {
     "brand": "Techview",
-    "name": "S16PRO"
+    "name": "Techview_S16PRO"
   },
   "S17Pro": {
     "brand": "Techview",
@@ -151950,6 +151990,10 @@
   "Armor X17 Pro": {
     "brand": "Ulefone",
     "name": "Armor X17 Ultra"
+  },
+  "Armor X18": {
+    "brand": "Ulefone",
+    "name": "Armor X18"
   },
   "Armor_X2": {
     "brand": "Ulefone",
@@ -172325,7 +172369,7 @@
   },
   "MAGNO S": {
     "brand": "Zuum",
-    "name": "MAGNO S"
+    "name": "MAGNO_S1"
   },
   "MAGNO C3": {
     "brand": "Zuum",
@@ -173230,6 +173274,10 @@
   "F11_V_US": {
     "brand": "fezawio",
     "name": "F11_V_US"
+  },
+  "F12_C": {
+    "brand": "fezawio",
+    "name": "F12_C"
   },
   "F12_EEA": {
     "brand": "fezawio",
@@ -175378,10 +175426,6 @@
   "theloop_ROW": {
     "brand": "loopDL",
     "name": "Loop"
-  },
-  "LoopPhone": {
-    "brand": "loopDL",
-    "name": "LoopPhone"
   },
   "HaierP8B": {
     "brand": "menfop",
