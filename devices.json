@@ -643,6 +643,10 @@
     "brand": "AEEZO",
     "name": "TP901"
   },
+  "X6B": {
+    "brand": "AEEZO",
+    "name": "X6B_E"
+  },
   "afriphone S10": {
     "brand": "AFRICELL",
     "name": "S10"
@@ -12075,6 +12079,10 @@
     "brand": "Wansa",
     "name": "xiaoyushan_emW"
   },
+  "BIGWALNUT_B3": {
+    "brand": "BIGWALNUT",
+    "name": "BIGWALNUT_B3"
+  },
   "BIGWALNUT_B5": {
     "brand": "BIGWALNUT",
     "name": "BIGWALNUT_B5"
@@ -19019,6 +19027,10 @@
     "brand": "CEPTER",
     "name": "CTABEVO146128"
   },
+  "CTABEVO6128": {
+    "brand": "CEPTER",
+    "name": "CTABEVO6128"
+  },
   "CTABEVOP12": {
     "brand": "CEPTER",
     "name": "CTABEVOP12"
@@ -22418,6 +22430,10 @@
   "Impact_Lux_Display": {
     "brand": "Clevertouch",
     "name": "IMPACT Lux"
+  },
+  "IFPD3576_Pro": {
+    "brand": "Clevertouch",
+    "name": "Interactive_Touchscreen_Display"
   },
   "Pro_C_Display": {
     "brand": "Clevertouch",
@@ -25907,6 +25923,10 @@
     "brand": "DEERTiME",
     "name": "E9-W"
   },
+  "E9_C": {
+    "brand": "DEERTiME",
+    "name": "E9_C"
+  },
   "E9_E": {
     "brand": "DEERTiME",
     "name": "E9_E"
@@ -27137,7 +27157,7 @@
   },
   "M90": {
     "brand": "raemond",
-    "name": "M90_EEA_B"
+    "name": "M90_US_B"
   },
   "SLP28": {
     "brand": "DOMO",
@@ -29013,7 +29033,7 @@
   },
   "Sonic Lite": {
     "brand": "Digit",
-    "name": "Sonic Lite"
+    "name": "Sonic_Lite_EG"
   },
   "Sonic One": {
     "brand": "Digit",
@@ -45591,6 +45611,10 @@
     "brand": "HUGEROCK",
     "name": "T-Smart-H72-4G"
   },
+  "C3017": {
+    "brand": "HUIHUANG",
+    "name": "C3017_EEA"
+  },
   "E10_A": {
     "brand": "HUIHUANG",
     "name": "E10_A_US"
@@ -46922,6 +46946,10 @@
   "helio 65": {
     "brand": "Helio",
     "name": "helio_65"
+  },
+  "helio VOLT 30": {
+    "brand": "Helio",
+    "name": "helio_VOLT_30"
   },
   "A900": {
     "brand": "HelloPro",
@@ -49830,6 +49858,10 @@
   "Alfa 11BT Lite": {
     "brand": "Hometech",
     "name": "ALFA10MX"
+  },
+  "ALFA10SP": {
+    "brand": "Hometech",
+    "name": "ALFA10SP"
   },
   "ALFA10TB": {
     "brand": "Hometech",
@@ -64673,7 +64705,7 @@
   },
   "1095EL1A": {
     "brand": "KENSHI",
-    "name": "1095EL1A"
+    "name": "1095EL1A_ROW"
   },
   "8HH1A": {
     "brand": "KENSHI",
@@ -78179,6 +78211,10 @@
     "brand": "Lesia",
     "name": "BRIGHT_20"
   },
+  "BRIGHT_20C": {
+    "brand": "Lesia",
+    "name": "BRIGHT_20C"
+  },
   "BRIGHT 3": {
     "brand": "Lesia",
     "name": "BRIGHT_3"
@@ -79758,6 +79794,10 @@
   "M_HORSE_M": {
     "brand": "M-Horse",
     "name": "MHORSE M"
+  },
+  "M_18_ProMax": {
+    "brand": "M-Horse",
+    "name": "M_18_ProMax_RU"
   },
   "M26": {
     "brand": "M-Horse",
@@ -85298,6 +85338,10 @@
   "MinttPoro": {
     "brand": "Mintt",
     "name": "MinttPoro"
+  },
+  "Mintt_P10": {
+    "brand": "Mintt",
+    "name": "Mintt_P10"
   },
   "Mintt T11 SE": {
     "brand": "Mintt",
@@ -102159,6 +102203,10 @@
     "brand": "PROTON",
     "name": "Infinity 8"
   },
+  "Maxtab_Plus": {
+    "brand": "PROTON",
+    "name": "Maxtab-PLUS"
+  },
   "NitroX": {
     "brand": "PROTON",
     "name": "NitroX"
@@ -113935,6 +113983,10 @@
     "brand": "SEGO",
     "name": "Hot_100"
   },
+  "Hot 200": {
+    "brand": "SEGO",
+    "name": "Hot_200G"
+  },
   "MATE 10": {
     "brand": "SEGO",
     "name": "MATE_10"
@@ -114470,6 +114522,10 @@
   "K13_EEA": {
     "brand": "SKYEGG",
     "name": "K13_EEA"
+  },
+  "K13_U": {
+    "brand": "SKYEGG",
+    "name": "K13_U"
   },
   "K13_US": {
     "brand": "SKYEGG",
