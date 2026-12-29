@@ -1139,6 +1139,10 @@
     "brand": "ALT.mive",
     "name": "Style Folder 2"
   },
+  "AT-M160": {
+    "brand": "ALT.mive",
+    "name": "Style Folder 3"
+  },
   "A SENSE": {
     "brand": "ALTOP",
     "name": "ALTOP E board"
@@ -2357,7 +2361,7 @@
   },
   "A780G": {
     "brand": "AZPEN",
-    "name": "A780G1"
+    "name": "A780G2"
   },
   "A780G1": {
     "brand": "AZPEN",
@@ -16315,6 +16319,10 @@
     "brand": "Blackview",
     "name": "WAVE 3"
   },
+  "WAVE 5C": {
+    "brand": "Blackview",
+    "name": "WAVE 5C"
+  },
   "WAVE 6C": {
     "brand": "Blackview",
     "name": "WAVE 6C"
@@ -25797,11 +25805,11 @@
   },
   "RTC_M102": {
     "brand": "DARVEEN",
-    "name": "RTC_M102"
+    "name": "RTC_M102_US"
   },
   "RTC_M82": {
     "brand": "DARVEEN",
-    "name": "RTC_M82"
+    "name": "RTC_M82_US"
   },
   "SURF1000": {
     "brand": "DBM Maroc",
@@ -81551,6 +81559,10 @@
     "brand": "Majestic",
     "name": "TAB_814"
   },
+  "TAB_824_PLUS": {
+    "brand": "Majestic",
+    "name": "TAB_824_PLUS"
+  },
   "TAB_847_3G": {
     "brand": "Majestic",
     "name": "TAB_847_3G"
@@ -81749,7 +81761,7 @@
   },
   "RT1310B": {
     "brand": "MapleSystems",
-    "name": "RT1310B"
+    "name": "RT1310B_US"
   },
   "DV6067H": {
     "brand": "MarQ",
@@ -98451,6 +98463,10 @@
     "brand": "Oppo",
     "name": "Pad 5 Pro"
   },
+  "OPD2620": {
+    "brand": "Oppo",
+    "name": "Pad 6"
+  },
   "OPD2615": {
     "brand": "Oppo",
     "name": "Pad 6 F Lite Edition"
@@ -114014,6 +114030,10 @@
   "Orbit O2": {
     "brand": "SEGO",
     "name": "Orbit O2"
+  },
+  "Orbit O5": {
+    "brand": "SEGO",
+    "name": "Orbit O5"
   },
   "S24 Neo": {
     "brand": "SEGO",
@@ -150559,6 +150579,10 @@
     "brand": "Topwise",
     "name": "SK315"
   },
+  "SK321S": {
+    "brand": "Topwise",
+    "name": "SK321S"
+  },
   "Torex8plus": {
     "brand": "Torex",
     "name": "Rugged_tablets"
@@ -153334,6 +153358,10 @@
   "UNONU N63": {
     "brand": "Unonu",
     "name": "N63A"
+  },
+  "UL65": {
+    "brand": "Unonu",
+    "name": "UL65"
   },
   "UN55L": {
     "brand": "Unonu",
@@ -175315,6 +175343,10 @@
     "brand": "incar",
     "name": "TL65611S01"
   },
+  "INCLO SMART TV": {
+    "brand": "inclo",
+    "name": "INCLO"
+  },
   "G4i": {
     "brand": "indigi",
     "name": "G4i"
@@ -177363,9 +177395,17 @@
     "brand": "verifone",
     "name": "IX90_CQA1103_EEA"
   },
+  "VS102-P": {
+    "brand": "verifone",
+    "name": "Softpos portable"
+  },
   "VG100": {
     "brand": "verifone",
     "name": "VG1"
+  },
+  "VS102-M": {
+    "brand": "verifone",
+    "name": "Verifone Victa SoftPOS Mobile"
   },
   "VG102": {
     "brand": "verifone",
@@ -177978,6 +178018,10 @@
   "T18A": {
     "brand": "viwoods",
     "name": "T18A"
+  },
+  "E940-3080-00": {
+    "brand": "vtech",
+    "name": "vtech VKS 10"
   },
   "Hybrid Stick": {
     "brand": "waiputv",
