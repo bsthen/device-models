@@ -93943,6 +93943,10 @@
     "brand": "Nothing",
     "name": "Nothing Phone (4b)"
   },
+  "A036": {
+    "brand": "Nothing",
+    "name": "Nothing Phone (4c)"
+  },
   "A001T": {
     "brand": "Nothing",
     "name": "Phone (3a) Lite"
@@ -94866,6 +94870,10 @@
   "F21": {
     "brand": "ORBYS",
     "name": "F21"
+  },
+  "TS16": {
+    "brand": "ORBYS",
+    "name": "TS16"
   },
   "ORCA FHD Android TV": {
     "brand": "ORCA",
@@ -154559,6 +154567,14 @@
     "brand": "Vaxcare",
     "name": "VaxHub2"
   },
+  "K11Pro": {
+    "brand": "Vcivik",
+    "name": "K11Pro"
+  },
+  "KT156MAX": {
+    "brand": "Vcivik",
+    "name": "KT156MAX"
+  },
   "Vectra 4K Box": {
     "brand": "Vectra",
     "name": "Vectra 4K Box"
@@ -164443,9 +164459,21 @@
     "brand": "Xiaomi",
     "name": "Xiaomi 18 Fold"
   },
+  "2609BPN61G": {
+    "brand": "Xiaomi",
+    "name": "Xiaomi 18 Pro"
+  },
   "M610BB": {
     "brand": "Xiaomi",
     "name": "Xiaomi 18 Pro"
+  },
+  "2611FPNFAG": {
+    "brand": "Xiaomi",
+    "name": "Xiaomi 18 Pro Max"
+  },
+  "2611FPNFAR": {
+    "brand": "Xiaomi",
+    "name": "Xiaomi 18 Pro Max"
   },
   "M154FF": {
     "brand": "Xiaomi",
