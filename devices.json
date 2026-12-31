@@ -13069,7 +13069,7 @@
   },
   "ORBIT_MAX": {
     "brand": "BMobile",
-    "name": "ORBIT_MAX"
+    "name": "ORBIT_MAX_TG07"
   },
   "ORION_A2_TG06": {
     "brand": "BMobile",
@@ -31915,6 +31915,10 @@
     "brand": "EGOTEK",
     "name": "Venus10"
   },
+  "FC_75LED": {
+    "brand": "EIBOARD",
+    "name": "FC_75LED"
+  },
   "EB-Q_series": {
     "brand": "EJBOARD",
     "name": "EJ_IFPD"
@@ -45621,7 +45625,7 @@
   },
   "C3017": {
     "brand": "HUIHUANG",
-    "name": "C3017_EEA"
+    "name": "C3017_US"
   },
   "E10_A": {
     "brand": "HUIHUANG",
@@ -46794,6 +46798,10 @@
   "HSD0008": {
     "brand": "HannSpree",
     "name": "SN10HR4B"
+  },
+  "HT5": {
+    "brand": "Hanshow",
+    "name": "HT5"
   },
   "CT10-W0C3": {
     "brand": "Hanshow",
@@ -58663,6 +58671,10 @@
     "brand": "IRIS_OHYAMA",
     "name": "TM12F8W74"
   },
+  "TM12G1Q74": {
+    "brand": "IRIS_OHYAMA",
+    "name": "TM12G1Q74"
+  },
   "TM153": {
     "brand": "IRIS_OHYAMA",
     "name": "TM153M6"
@@ -64714,6 +64726,10 @@
   "1095EL1A": {
     "brand": "KENSHI",
     "name": "1095EL1A_ROW"
+  },
+  "868EL1B": {
+    "brand": "KENSHI",
+    "name": "868EL1B"
   },
   "8HH1A": {
     "brand": "KENSHI",
@@ -73198,6 +73214,10 @@
   "LOGIC_L55V": {
     "brand": "LOGIC",
     "name": "LOGIC_L55V"
+  },
+  "LOGIC_L_PAD_ULTRA": {
+    "brand": "LOGIC",
+    "name": "LOGIC_L_PAD_ULTRA_NEU"
   },
   "T10MW": {
     "brand": "LOGIC",
@@ -91099,6 +91119,10 @@
     "brand": "NAUIX",
     "name": "N803S"
   },
+  "NET_X3": {
+    "brand": "NAUTA",
+    "name": "NET_X3"
+  },
   "NAV X1": {
     "brand": "NAV Global",
     "name": "NAV X1"
@@ -98126,6 +98150,10 @@
   "PKW120": {
     "brand": "Oppo",
     "name": "OPPO A6i 5G"
+  },
+  "CPH3037": {
+    "brand": "Oppo",
+    "name": "OPPO A7c"
   },
   "PELM00": {
     "brand": "Oppo",
@@ -154322,6 +154350,10 @@
   "VS_S_P4": {
     "brand": "VS Visu",
     "name": "VS_S_P4"
+  },
+  "VTGR-1001": {
+    "brand": "VSAP",
+    "name": "VTGR-1001"
   },
   "V.35": {
     "brand": "VSN",
