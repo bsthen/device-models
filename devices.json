@@ -19139,6 +19139,10 @@
     "brand": "CGV (France)",
     "name": "Ultimate T8"
   },
+  "C5E": {
+    "brand": "CHAINWAY",
+    "name": "C5E"
+  },
   "C60": {
     "brand": "Oukitel",
     "name": "OUKITEL_C60_EEA"
@@ -27103,6 +27107,10 @@
     "brand": "DNA",
     "name": "DNA Hubi Soundbox"
   },
+  "H618_Pro": {
+    "brand": "DNA",
+    "name": "H618_Pro"
+  },
   "DNSNETB866VW": {
     "brand": "DNS:NET",
     "name": "DNSNETB866VW"
@@ -33699,6 +33707,10 @@
     "brand": "Emporia",
     "name": "emporiaSMART.7lite"
   },
+  "JEM-AW33-23": {
+    "brand": "Emsym",
+    "name": "JEM-AW33-23"
+  },
   "f400": {
     "brand": "Emtec",
     "name": "F400"
@@ -39574,6 +39586,10 @@
   "T-104KC": {
     "brand": "Gfast",
     "name": "T-104KC"
+  },
+  "T_104": {
+    "brand": "Gfast",
+    "name": "T_104"
   },
   "T_106": {
     "brand": "Gfast",
@@ -64746,6 +64762,10 @@
   "8HZ1B": {
     "brand": "KENSHI",
     "name": "8HZ1B"
+  },
+  "8HZ2B": {
+    "brand": "KENSHI",
+    "name": "8HZ2B"
   },
   "Armor C1 Max": {
     "brand": "KENSHI",
@@ -93887,6 +93907,10 @@
     "brand": "Nordalp",
     "name": "Nordalp-X21-Pro"
   },
+  "RT8 Pro": {
+    "brand": "Nordalp",
+    "name": "RT8 Pro"
+  },
   "X6 Pro": {
     "brand": "Nordalp",
     "name": "X6 Pro"
@@ -97199,6 +97223,10 @@
     "brand": "Oppo",
     "name": "A79t"
   },
+  "CPH3037": {
+    "brand": "Oppo",
+    "name": "A7c"
+  },
   "PCDT00": {
     "brand": "Oppo",
     "name": "A7n"
@@ -98151,10 +98179,6 @@
     "brand": "Oppo",
     "name": "OPPO A6i 5G"
   },
-  "CPH3037": {
-    "brand": "Oppo",
-    "name": "OPPO A7c"
-  },
   "PELM00": {
     "brand": "Oppo",
     "name": "OPPO A95 5G"
@@ -98222,6 +98246,10 @@
   "OPD2102": {
     "brand": "Oppo",
     "name": "OPPO Pad Air"
+  },
+  "OPD2611": {
+    "brand": "Oppo",
+    "name": "OPPO Pad Air6c 4G SIM卡版"
   },
   "OPD2302": {
     "brand": "Oppo",
@@ -133759,6 +133787,10 @@
     "brand": "Smart",
     "name": "FW503KH"
   },
+  "LH_P26038945": {
+    "brand": "Smart",
+    "name": "KX_T"
+  },
   "Max": {
     "brand": "TMB(A)",
     "name": "Max"
@@ -153507,6 +153539,10 @@
     "brand": "Urovo",
     "name": "DT630"
   },
+  "DT630_Lite": {
+    "brand": "Urovo",
+    "name": "DT630 Lite"
+  },
   "DT66": {
     "brand": "Urovo",
     "name": "DT66"
@@ -154774,6 +154810,10 @@
   "Veidoo_S50_Pro": {
     "brand": "Veidoo",
     "name": "Veidoo_S50_Pro"
+  },
+  "Veidoo_S60": {
+    "brand": "Veidoo",
+    "name": "Veidoo_S60"
   },
   "Veidoo_S60_Pro": {
     "brand": "Veidoo",
@@ -161278,6 +161318,10 @@
   "WLT710M": {
     "brand": "Wexler",
     "name": "WLT710M"
+  },
+  "700055435": {
+    "brand": "Wexler",
+    "name": "embedded_0156"
   },
   "S888": {
     "brand": "Whisbird",
